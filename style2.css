@@ -1,0 +1,111 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #27d0ffc8;
+    color: #ffffff ;
+}
+
+.menu {
+    width: 40px; /* ปรับขนาดตามที่ต้องการ */
+    height: auto; /* รักษาสัดส่วนการแสดงผล */
+}
+
+.Left1 {
+    width: 43px; /* ปรับขนาดตามที่ต้องการ */
+    height: auto; /* รักษาสัดส่วนการแสดงผล */
+}
+
+.Right1 {
+    width: 40px; /* ปรับขนาดตามที่ต้องการ */
+    height: auto; /* รักษาสัดส่วนการแสดงผล */
+}
+
+.nav-icons {
+    display: flex;
+    gap: 10px; /* ระยะห่างระหว่างไอคอน */
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.product-images {
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+
+.product-images img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+}
+
+.imme {
+    display: flex; /* ใช้ Flexbox ภายใน div */
+    gap: 20px; /* ระยะห่างระหว่างรูปภาพ */
+    margin-left: 20px; /* ผลัก div ไปที่ขวา */
+    width: 800px; /* ขนาดที่ต้องการสำหรับ div */
+    margin-top: 120px;
+}
+
+.image1 {
+    transform: rotate(-10deg); /* หมุนรูปภาพทางซ้าย */
+}
+
+.image2 {
+    transform: rotate(10deg); /* หมุนรูปภาพทางขวา */
+}
+
+.product-info {
+    margin-left: 50px;
+}
+
+.product-info h3 {
+    color: #444;
+}
+
+.product-info p {
+    color: #666;
+}
+
+button {
+    background-color: rgb(68, 214, 244);
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: rgb(64, 209, 142);
+}
+
+.video-container {
+    display: flex;
+    justify-content: center; /* จัดวิดีโอให้อยู่กลาง container */
+    padding: 0 20px; /* เพิ่ม padding ด้านซ้ายและขวา */
+}
+
+video {
+    display: block; /* ทำให้วิดีโอแสดงเป็นบล็อก */
+    max-width: 100%; /* ปรับขนาดวิดีโอให้ไม่เกินขนาดของ container */
+    height: auto; /* รักษาสัดส่วนการแสดงผล */
+    border: 2px solid #739def; /* เพิ่มขอบให้กับวิดีโอ */
+    border-radius: 10px; /* ทำให้มุมของวิดีโอมีขอบโค้ง */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* เพิ่มเงาให้กับวิดีโอ */
+}
